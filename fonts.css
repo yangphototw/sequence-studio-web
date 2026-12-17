@@ -1,0 +1,16 @@
+/* Bundled OFL fonts: see FONT_LICENSES.md. Full regional character maps retained. */
+@font-face {
+  font-family: "Noto Sans TC";
+  src: url("fonts/noto-sans-tc.woff") format("woff");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Serif TC";
+  src: url("fonts/noto-serif-tc.woff") format("woff");
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+}
